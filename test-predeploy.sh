@@ -2,12 +2,12 @@
 set -e
 
 echo "Predeploy starting..."
-echo "FAIL_PREDEPLOY is set to: ${FAIL_PREDEPLOY}"
+echo "FAIL_PREDEPLOY is: ${FAIL_PREDEPLOY}"
 
 if [ "$FAIL_PREDEPLOY" = "true" ]; then
-  echo "Failing predeploy intentionally for testing"
+  echo "Failing predeploy intentionally"
   exit 1
 fi
 
-echo "Predeploy succeeded — no work to do"
+echo "Predeploy succeeded"
 exit 0

@@ -6,8 +6,13 @@ RUN npm ci --only=production && npm cache clean --force
 FROM node:22-alpine AS runtime
 WORKDIR /app
 
+# Install bash for predeploy scripts
+RUN apk add --no-cache bash
+
 COPY --from=deps /app/node_modules ./node_modules
 COPY index.js ./
+COPY test-predeploy.sh ./
+RUN chmod +x test-predeploy.sh
 
 # Run as non-root user
 RUN addgroup -S appgroup && adduser -S appuser -G appgroup
