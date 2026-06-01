@@ -20,7 +20,7 @@ jobs:
               env:
                 PORTER_APP_NAME: redis-demo
                 PORTER_CLUSTER: "1"
-                PORTER_DEPLOYMENT_TARGET_ID: eef13548-2527-4738-b673-22a2c094d667
+                PORTER_DEPLOYMENT_TARGET_ID: bb572e11-9d2a-415a-9014-20295229cedc
                 PORTER_HOST: https://noe-dev.withporter.run
                 PORTER_PROJECT: "1"
                 PORTER_TAG: ${{ steps.vars.outputs.sha_short }}
